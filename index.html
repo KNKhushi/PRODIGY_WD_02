@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="ambient" aria-hidden="true">
+        <span class="blob b1"></span>
+        <span class="blob b2"></span>
+        <span class="blob b3"></span>
+        <span class="grid-glow"></span>
+    </div>
+    <div class="stopwatch">
+        <div class="header">
+            <h1>Stopwatch</h1>
+            <button id="theme-toggle">🌙</button>
+        </div>
+        <div class="display-wrap">
+            <div class="display-ring" aria-hidden="true"></div>
+            <div id="display">00:00:00.000</div>
+        </div>
+        <div class="buttons">
+            <button id="start">Start</button>
+            <button id="pause">Pause</button>
+            <button id="reset">Reset</button>
+            <button id="lap">Lap</button>
+        </div>
+        <div class="shortcuts">
+            <small>Keyboard: Space (Start/Pause), R (Reset), L (Lap)</small>
+        </div>
+        <div id="laps"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
